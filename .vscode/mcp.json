@@ -1,0 +1,39 @@
+{
+    "servers": {
+        "rolldice": {
+        "type": "http",
+        "url": "https://rolldice.ausbizconsulting.com.au/api/mcp"
+        },
+        "bootcamp-rag": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "mcp-remote",
+            "https://ai-assist.ausbizconsulting.com.au/api/mcp"
+        ]
+        },
+        "tech-bootcamp-consultations": {
+        "command": "npx",
+        "args": [
+            "-y",
+            "mcp-remote",
+            "https://ai-assist.ausbizconsulting.com.au/api/mcp"
+        ]
+        },
+        "github": {
+        "type": "http",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "headers": {
+            "Authorization": "Bearer ${input:github_mcp_pat}"
+        }
+        }
+    },
+    "inputs": [
+        {
+        "type": "promptString",
+        "id": "github_mcp_pat",
+        "description": "GitHub Personal Access Token",
+        "password": true
+        }
+    ]
+}

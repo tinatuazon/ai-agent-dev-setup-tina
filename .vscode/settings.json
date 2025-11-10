@@ -1,0 +1,11 @@
+{
+    "chat.mcp.serverSampling": {
+        "week-1-deliverables/.vscode/mcp.json: github": {
+            "allowedModels": [
+                "copilot/gpt-5-mini",
+                "copilot/claude-sonnet-4",
+                "copilot/gpt-4.1"
+            ]
+        }
+    }
+}
